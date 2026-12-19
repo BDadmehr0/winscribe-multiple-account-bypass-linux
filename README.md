@@ -12,6 +12,7 @@ chmod +x clear-account-record-linux.sh
 
 ```bash
 # اجرای معمولی (با پشتیبان‌گیری)
+
 ./clear-account-record-linux.sh
 
 # بستن Windscribe قبل از پاک‌سازی (توصیه‌شده)
